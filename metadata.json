@@ -1,0 +1,6 @@
+{
+  "name": "Infinite Life Simulation",
+  "description": "A procedural, open-world text-based fantasy life simulation game where you live, work, and build relationships in a dynamic magical world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
